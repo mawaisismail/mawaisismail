@@ -25,4 +25,3 @@ Software Engineering Team Lead and full-stack engineer from Pakistan. I build we
 
 - **[LeadRadar](https://github.com/mawaisismail/caprae-leadradar)**: finds, verifies and ranks sales leads with explainable scores (TypeScript).
 - **[Codebase Investigator](https://github.com/mawaisismail/codebase-investigator)**: ask questions about any public GitHub repo and get answers cited to exact files and lines (Python, FastAPI).
-- **[Blueprint Extraction](https://github.com/mawaisismail/blueprint-extraction)**: pulls structured part data from scanned engineering drawings, with a click-to-verify review screen (TypeScript).
