@@ -18,7 +18,7 @@ Software Engineering Team Lead and full-stack engineer from Pakistan. I build we
 |---|---|---|
 | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | [Keep unsaved edits when the note editor re-renders](https://github.com/lfnovo/open-notebook/pull/1760) | In review |
 | [TanStack/form](https://github.com/TanStack/form) | [Remove a runtime import cycle in form-core error routing](https://github.com/TanStack/form/pull/2554) | In review |
-| [mirabase/mirabase](https://github.com/mirabase/mirabase) | [Go SDK: list a file's versions with `Files.Versions`](https://github.com/mirabase/mirabase/pull/307) | In review |
+| [mirabase/mirabase](https://github.com/mirabase/mirabase) | [Go SDK: list a file's versions with `Files.Versions`](https://github.com/mirabase/mirabase/pull/307) | Merged |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [SDK: use the pinned or default Space for agent memories](https://github.com/mirabase/mirabase/pull/286) | In review |
 
 #### Selected projects
