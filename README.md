@@ -20,6 +20,7 @@ Software Engineering Team Lead and full-stack engineer from Pakistan. I build we
 | [TanStack/form](https://github.com/TanStack/form) | [Remove a runtime import cycle in form-core error routing](https://github.com/TanStack/form/pull/2554) | In review |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [Vercel AI SDK: a runnable example that needs no model key](https://github.com/mirabase/mirabase/pull/376) | Merged |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [LangGraph: fix the memory-graph example's import](https://github.com/mirabase/mirabase/pull/389) | In review |
+| [mirabase/mirabase](https://github.com/mirabase/mirabase) | [n8n: community node with the credential, File and Retrieval](https://github.com/mirabase/mirabase/pull/469) | In review |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [TypeScript and Python SDKs: read a window of a long text](https://github.com/mirabase/mirabase/pull/368) | Merged |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [Go SDK: the short path `Remember`, `Recall` and `Forget`](https://github.com/mirabase/mirabase/pull/311) | Merged |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [Go SDK: list a file's versions with `Files.Versions`](https://github.com/mirabase/mirabase/pull/307) | Merged |
