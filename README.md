@@ -18,6 +18,8 @@ Software Engineering Team Lead and full-stack engineer from Pakistan. I build we
 |---|---|---|
 | [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | [Keep unsaved edits when the note editor re-renders](https://github.com/lfnovo/open-notebook/pull/1760) | In review |
 | [TanStack/form](https://github.com/TanStack/form) | [Remove a runtime import cycle in form-core error routing](https://github.com/TanStack/form/pull/2554) | In review |
+| [mirabase/mirabase](https://github.com/mirabase/mirabase) | [n8n: Conversation, Memory and Space resources and a Space picker](https://github.com/mirabase/mirabase/pull/518) | In review |
+| [mirabase/mirabase](https://github.com/mirabase/mirabase) | [MCP: say that forgetting an account memory erases it for good](https://github.com/mirabase/mirabase/pull/517) | In review |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [Vercel AI SDK: a runnable example that needs no model key](https://github.com/mirabase/mirabase/pull/376) | Merged |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [LangGraph: fix the memory-graph example's import](https://github.com/mirabase/mirabase/pull/389) | Merged |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [n8n: community node with the credential, File and Retrieval](https://github.com/mirabase/mirabase/pull/469) | Merged |
