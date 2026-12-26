@@ -16,6 +16,7 @@ Software Engineering Team Lead and full-stack engineer from Pakistan. I build we
 
 | Project | Pull request | Status |
 |---|---|---|
+| [mirabase/mirabase](https://github.com/mirabase/mirabase) | [OpenCode plugin: start each session with the project's memory](https://github.com/mirabase/mirabase/pull/547) | In review |
 | [TanStack/form](https://github.com/TanStack/form) | [Remove a runtime import cycle in form-core error routing](https://github.com/TanStack/form/pull/2554) | In review |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [Memory: a forget that worked no longer answers "operation in progress"](https://github.com/mirabase/mirabase/pull/531) | In review |
 | [mirabase/mirabase](https://github.com/mirabase/mirabase) | [n8n: Conversation, Memory and Space resources and a Space picker](https://github.com/mirabase/mirabase/pull/518) | In review |
